@@ -1,8 +1,8 @@
-### Hey there!
+### Hi, I'm Scout 👋 
 
-- 🌱 I’m currently a data analyst in [Oakland Unified School District's Research, Assessment, and Data Department](https://www.ousddata.org/staff.html)!
-- 📚 I recently completed my [Masters in Environmental Data Science](https://ucsb-meds.github.io) at the Bren School of the Environment at University of California, Santa Barbara.
-- 📫 How to reach me: scoutcleonard@gmail.com
+- 🌱 Data analyst with [Oakland Unified's Research, Assessment, and Data Department](https://www.ousddata.org/staff.html)
+- 📚 Curious graduate of the [Masters in Environmental Data Science](https://ucsb-meds.github.io) program at UCSB's Bren School
+- 💬 Ask me about: tidy data, trail snacks, and education data quirks ("Hey, Scout! What's 'Grade 13'")
+- 🏔 Alpine lakes swum in: **n = 8** (sample size growing; p(skipping a lake) ≈ 0)
 - 😄 Pronouns: she/her
-- 🏔 Fun fact: I am a beginner backpacker and swim in every alpine lake I see :)
-
+- 📫 Reach me: scoutcleonard@gmail.com
